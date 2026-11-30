@@ -25,6 +25,11 @@ h1 {
     margin-bottom: 20px;
 }
 
+h1::selection {
+    background-color: white;
+    color: #c300ff;
+}
+
 .image {
     width: 230px;
     height: auto;
