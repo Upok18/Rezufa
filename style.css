@@ -26,7 +26,7 @@ h1 {
 }
 
 h1::selection {
-    background-color: white;
+    background-color: rgb(209, 209, 209);
     color: #c300ff;
 }
 
