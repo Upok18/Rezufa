@@ -14,11 +14,12 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
+    font-size: 30px;
 }
 
 h1 {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-size: 74%;
+    font-size: 100%;
     text-align: center;
     color: #3cff00;
     margin-bottom: 20px;
